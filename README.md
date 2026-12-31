@@ -1,12 +1,12 @@
 # sarab-site
 
-موقع عرض بسيط لتطبيق **سراب** (SkyAgent). HTML و CSS و JS بس — مفيش framework ومفيش build step.
+موقع عرض بسيط لتطبيق **سراب** (SkyAgent). HTML و CSS و JS بس، مفيش framework ومفيش build step.
 
-- `index.html` — الصفحة كلها.
-- `styles.css` — الألوان والخطوط والمسافات. الألوان والخطوط من فرع `identity` في مستودع [SkyAgent](https://github.com/moazmmu988-wq/SkyAgent): `colors.xml` و `SarabTheme.kt`.
-- `app.js` — إعادة رسم العلامة، ودخول الأقسام.
-- `fonts/` — Noto Naskh Arabic (Regular و Bold) و Noto Kufi Arabic (Medium)، محوّلة woff2 من نفس المستودع. الترخيص SIL OFL.
-- `favicon.svg` — العلامة.
+- `index.html`: الصفحة كلها.
+- `styles.css`: الألوان والخطوط والمسافات. الألوان والخطوط من فرع `identity` في مستودع [SkyAgent](https://github.com/moazmmu988-wq/SkyAgent): `colors.xml` و `SarabTheme.kt`.
+- `app.js`: إعادة رسم العلامة، ودخول الأقسام.
+- `fonts/`: Noto Naskh Arabic (Regular و Bold) و Noto Kufi Arabic (Medium)، محوّلة woff2 من نفس المستودع. الترخيص SIL OFL.
+- `favicon.svg`: العلامة.
 
 ## تعديل
 
