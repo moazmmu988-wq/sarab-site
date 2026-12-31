@@ -443,7 +443,7 @@ h2 {
   margin-bottom: 8px;
 }
 .palette b { font-family: var(--naskh); font-weight: 700; font-size: 16px; color: var(--milk); }
-.palette code { font-size: 12px; color: var(--brass-high); letter-spacing: .02em; direction: ltr; unicode-bidi: isolate; }
+.palette code { font-size: 12px; color: var(--brass-high); letter-spacing: .02em; direction: ltr; unicode-bidi: isolate; text-align: right; }
 .palette em { font-style: normal; font-size: 13px; color: var(--milk-dim); }
 
 /* ---------- الخط ---------- */
