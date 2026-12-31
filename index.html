@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سراب — بيقرا الشاشة ويعمل خطوة واحدة</title>
+<meta name="description" content="سراب تطبيق أندرويد بيقرا الشاشة وياخد خطوة واحدة في المرة، بموديل بيشتغل على التليفون نفسه. التطبيق مفيهوش صلاحية إنترنت.">
+<meta name="theme-color" content="#12100E">
+<meta property="og:title" content="سراب">
+<meta property="og:description" content="بيقرا الشاشة، ويختار حركة واحدة، ويعملها. على التليفون، من غير إنترنت.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sarab-naskh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sarab-naskh-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar-mark" href="#top" aria-label="سراب — لفوق">
+    <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false">
+      <path class="m-arch" d="M145.92,389.12 C149.22,245.35 218.57,123.7 256,112.64 C293.43,123.7 362.78,245.35 366.08,389.12"/>
+      <path class="m-water" d="M126.11,389.12 L385.89,389.12"/>
+    </svg>
+  </a>
+  <nav class="bar-nav">
+    <a href="#what">بيعمل إيه</a>
+    <a href="#screens">الشاشات</a>
+    <a href="#look">الشكل</a>
+    <a href="#model">الموديل</a>
+    <a class="bar-cta" href="#download">نزّل</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <svg class="mark play" viewBox="0 0 512 512" role="img" aria-label="علامة سراب: قوس مدبب واقف فوق انعكاسه في الماية">
+      <path class="s-arch" pathLength="1" d="M145.92,389.12 C149.22,245.35 218.57,123.7 256,112.64 C293.43,123.7 362.78,245.35 366.08,389.12"/>
+      <path class="s-water" pathLength="1" d="M126.11,389.12 L385.89,389.12"/>
+      <path class="s-reflect" pathLength="1" d="M145.92,389.12 C149.22,449.5 218.57,500.6 256,505.24 C293.43,500.6 362.78,449.5 366.08,389.12"/>
+    </svg>
+
+    <h1 class="name">سراب</h1>
+    <p class="lede">بيقرا الشاشة اللي قدامه، ويختار حركة واحدة، ويعملها.</p>
+    <p class="sub">على التليفون. من غير إنترنت.</p>
+
+    <div class="actions">
+      <a class="btn btn-solid" href="#download">نزّل النسخة التجريبية</a>
+      <a class="btn" href="#what">بيعمل إيه</a>
+    </div>
+
+    <button class="replay" type="button" data-replay>ارسمها تاني</button>
+  </section>
+
+  <section id="what" class="section">
+    <p class="kicker"><span>٠١</span> بيعمل إيه</p>
+    <h2>أربع حاجات، وبس</h2>
+
+    <ol class="steps">
+      <li>
+        <h3>يقرا الشاشة</h3>
+        <p>يشوف الكلام والأزرار اللي عليها، ويعرف هو واقف فين.</p>
+      </li>
+      <li>
+        <h3>يختار حركة واحدة</h3>
+        <p>من قائمة مسموحة: دوس، اكتب، سكرول، رجوع، البيت. حركة واحدة، وبعدها يبص على الشاشة تاني.</p>
+      </li>
+      <li>
+        <h3>يسأل قبل الحساس</h3>
+        <p>إرسال، دفع، حذف — مابيعملهاش غير لما تقول Allow.</p>
+      </li>
+      <li>
+        <h3>يقف لما تقوله</h3>
+        <p>STOP بيرمي أي رد لسه بيتكتب، ومابيستناش الرد يخلص.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="screens" class="section">
+    <p class="kicker"><span>٠٢</span> الشاشات</p>
+    <h2>الشكل اللي جاي</h2>
+    <p class="note">دي موديلات بالـHTML، مش سكرين شوت من التطبيق. الشكل ده لسه بيتحط في التطبيق، والنصوص اللي جوه الشاشات هي نصوص التطبيق زي ما هي.</p>
+
+    <div class="frames">
+
+      <figure class="frame">
+        <div class="screen" dir="ltr">
+          <p class="scr-name">سراب</p>
+          <p class="scr-h">Local model</p>
+          <p class="scr-status">No model loaded</p>
+          <p class="scr-btn primary">Import .task or .bin model</p>
+          <p class="scr-btn">Load saved model</p>
+          <p class="scr-h">Permissions</p>
+          <p class="scr-btn">Accessibility service</p>
+          <p class="scr-btn">Display over other apps</p>
+          <p class="scr-btn">Notifications</p>
+          <p class="scr-btn off">Start floating control</p>
+        </div>
+        <figcaption>
+          <span class="tag">موديل</span>
+          الموديل والصلاحيات. زر التشغيل بيفضل مقفول لحد ما التلاتة يبقوا تمام.
+        </figcaption>
+      </figure>
+
+      <figure class="frame">
+        <div class="screen screen-under" dir="ltr">
+          <div class="fake">
+            <p>Wi-Fi</p>
+            <p>Bluetooth</p>
+            <p>Display</p>
+            <p>Battery</p>
+          </div>
+          <div class="panel">
+            <p class="op-status">Reading screen…</p>
+            <p class="op-goal">What should I do?</p>
+            <div class="op-controls">
+              <span class="op-run">Run</span>
+              <span>STOP</span>
+              <span>Close</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <span class="tag">موديل</span>
+          الشريط العائم فوق أي تطبيق. تكتب الهدف، Run يمشي، STOP يقف.
+        </figcaption>
+      </figure>
+
+      <figure class="frame">
+        <div class="screen screen-under" dir="ltr">
+          <div class="fake">
+            <p>Wi-Fi</p>
+            <p>Bluetooth</p>
+            <p>Display</p>
+            <p>Battery</p>
+          </div>
+          <div class="panel">
+            <p class="op-status danger">Sensitive action. Allow send?</p>
+            <div class="op-controls">
+              <span class="op-run">Allow</span>
+              <span>Deny</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <span class="tag">موديل</span>
+          قبل الإرسال أو الدفع أو الحذف بيسأل. الصدأ هنا وبس.
+        </figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  <section id="look" class="section">
+    <p class="kicker"><span>٠٣</span> الشكل</p>
+    <h2>الألوان والخط</h2>
+    <p class="note">حِبر على ورق قديم تحت لمبة. مفيش وضع نهاري، ومفيش لون رابع غير الصدأ اللي معناه خطر.</p>
+
+    <h3 class="sub-h">الألوان</h3>
+    <ul class="palette">
+      <li><span class="chip" style="--c:#12100E"></span><b>حِبر</b><code>#12100E</code><em>الأرضية</em></li>
+      <li><span class="chip" style="--c:#1B1815"></span><b>حِبر مرتفع</b><code>#1B1815</code><em>الأسطح اللي فوق الأرضية</em></li>
+      <li><span class="chip" style="--c:#2A251F"></span><b>خط الحِبر</b><code>#2A251F</code><em>الخطوط الرفيعة</em></li>
+      <li><span class="chip" style="--c:#B08D57"></span><b>نُحاس</b><code>#B08D57</code><em>العلامة واللمسة الوحيدة</em></li>
+      <li><span class="chip" style="--c:#D4B07A"></span><b>نُحاس فاتح</b><code>#D4B07A</code><em>لما النُحاس ينوّر</em></li>
+      <li><span class="chip" style="--c:#8A6B3F"></span><b>نُحاس غامق</b><code>#8A6B3F</code><em>الحدود والحواف</em></li>
+      <li><span class="chip" style="--c:#E8DCC3"></span><b>لَبَن</b><code>#E8DCC3</code><em>كل الكلام</em></li>
+      <li><span class="chip" style="--c:#9A8F7B"></span><b>لَبَن خافت</b><code>#9A8F7B</code><em>الكلام اللي مش مهم</em></li>
+      <li><span class="chip" style="--c:#9B4A2F"></span><b>صَدأ</b><code>#9B4A2F</code><em>خطر بس</em></li>
+    </ul>
+
+    <h3 class="sub-h">الخط</h3>
+    <div class="spec">
+      <div class="spec-row">
+        <p class="t-name">سراب</p>
+        <p class="spec-tag">Naskh Bold · ٤٤ · الاسم</p>
+      </div>
+      <div class="spec-row">
+        <p class="t-title">الشاشة بتتقرا خطوة خطوة</p>
+        <p class="spec-tag">Naskh Regular · ٢٤ · العناوين</p>
+      </div>
+      <div class="spec-row">
+        <p class="t-body">الكلام العادي بيتكتب بنسخ، زي كتاب. سطر طويل شوية علشان تشوف السطر بيمشي إزاي على تليفون صغير، والمسافة بين السطور واسعة علشان العربي يتنفس.</p>
+        <p class="spec-tag">Naskh Regular · ١٦ · الكلام</p>
+      </div>
+      <div class="spec-row">
+        <p class="t-label">الحالة والسطور الصغيرة</p>
+        <p class="spec-tag">Kufi Medium · ١٣ · ليبل</p>
+      </div>
+    </div>
+
+    <h3 class="sub-h">العلامة</h3>
+    <p class="mark-note">قوس مدبب واقف فوق انعكاسه في الماية — سراب: حاجة شايفها ومش موجودة. القوس بيترسم في ٦٢٠ مللي، خط الماية في ٢٦٠، والانعكاس بيدخل آخر حاجة على ٧٦٠ وبيبقى أخفت حاجة في الصورة.</p>
+  </section>
+
+  <section id="model" class="section">
+    <p class="kicker"><span>٠٤</span> الموديل</p>
+    <h2>الحقيقة زي ما هي</h2>
+
+    <ul class="facts">
+      <li>
+        <h3>بيشتغل على التليفون</h3>
+        <p>Gemma 3 1B IT، نسخة int4، في ملف <code>.task</code> واحد. مفيش سيرفر ومفيش حساب.</p>
+      </li>
+      <li>
+        <h3>ملف واحد، مرة واحدة</h3>
+        <p>بتنزّل الملف من <span dir="ltr">litert-community/Gemma3-1B-IT</span> على Hugging Face مرة واحدة، وتستورده في التطبيق. التطبيق نفسه مفيهوش صلاحية إنترنت أصلاً، فمفيش حاجة بتطلع من الجهاز بعد كده.</p>
+      </li>
+      <li>
+        <h3>مش سريع</h3>
+        <p>موديل 1B على تليفون بـ٦ جيجا رام: كل خطوة بتاخد وقت، والهدف الطويل بيلخبطه. اكتب هدف قصير ومحدد، واقعد شايف الشاشة.</p>
+      </li>
+      <li>
+        <h3>حاجات مقفولة بالقفل</h3>
+        <p>كلام خانة كلمة السر مابيتشعتش للموديل. وSTOP بيرمي أي رد لسه بيتكتب. وزر مش متسمّى ممكن يفوت، فخليك بعيد عن تطبيقات البنوك.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="download" class="section download">
+    <p class="kicker"><span>٠٥</span> نزّل</p>
+    <h2>جرّبه على تليفونك</h2>
+
+    <div class="dl-card">
+      <p class="trial">نسخة تجريبية — مش جاهزة للناس</p>
+      <a class="btn btn-solid btn-lg" href="https://github.com/moazmmu988-wq/SkyAgent/releases/latest/download/skyagent.apk">نزّل skyagent.apk</a>
+      <p class="dl-meta">حوالي ١٩ ميجا · أندرويد · بيحتاج ملف موديل علشان يشتغل</p>
+      <p class="dl-note">لو الأندرويد رفض التثبيت: اقفل Auto Blocker من الإعدادات، وبعدين رجّعه. ولو مفتاح إمكانية الوصول طالع رمادي: App info للتطبيق ← ⋮ ← Allow restricted settings.</p>
+    </div>
+
+    <p class="repo-line">الكود مفتوح (MIT): <a href="https://github.com/moazmmu988-wq/SkyAgent" dir="ltr">github.com/moazmmu988-wq/SkyAgent</a></p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>سراب · <span dir="ltr">MIT</span></p>
+  <p>الخطوط: Noto Naskh Arabic و Noto Kufi Arabic (SIL OFL)</p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
